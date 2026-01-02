@@ -16,7 +16,7 @@ const server = http.createServer((req, res) => {
         res.statusCode = 200;
         res.end(JSON.stringify({ version: "1.0.0" }));
     }
-    // Route 3: 404 Catch-all
+    
     else {
         res.statusCode = 404;
         res.end(JSON.stringify({ error: "Resource not found" }));
