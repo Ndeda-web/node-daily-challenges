@@ -2,6 +2,11 @@
   "name": "Ndeda-web",
   "role": "Node.js Developer",
   "location": "Kenya",
-  "skills": ["JavaScript", "Node.js", "Express", "Git"],
+  "skills": [
+    { "id": "1", "name": "JavaScript", "level": "Expert" },
+    { "id": "2", "name": "Node.js", "level": "Intermediate" },
+    { "id": "3", "name": "Express", "level": "Beginner" },
+    { "id": "4", "name": "Git", "level": "Intermediate" }
+  ],
   "goal": "Mastering Backend by 2026"
 }
